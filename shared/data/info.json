@@ -1,0 +1,185 @@
+{
+  "longitude": 74.3213197,
+  "input_id": "9471c7aa-9a26-4bfe-a234-cddd5e11809a",
+  "link": "https://www.google.com/maps/place/B%26M+LEGAL+HUB/data=!4m7!3m6!1s0x39190560f8002c69:0x1ade09a92dca688!8m2!3d31.5301628!4d74.3213197!16s%2Fg%2F11ym05mm7z!19sChIJaSwA-GAFGTkRiKbckprgrQE?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "120999719502390920",
+  "title": "B&M LEGAL HUB",
+  "categories": [
+    "Law firm"
+  ],
+  "category": "Law firm",
+  "address": "170 Ferozepur Road، adjacent LESCO OFFICE, Ichhra Lahore, 54000, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "9 AM–11:30 PM"
+    ],
+    "Monday": [
+      "9 AM–11 PM"
+    ],
+    "Saturday": [
+      "9 AM–11:30 PM"
+    ],
+    "Sunday": [
+      "9 AM–10 PM"
+    ],
+    "Thursday": [
+      "9 AM–11:30 PM"
+    ],
+    "Tuesday": [
+      "9 AM–11 PM"
+    ],
+    "Wednesday": [
+      "9 AM–11:30 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 321 9822298",
+  "plus_code": "G8JC+3G Lahore, Pakistan",
+  "review_count": 25,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 25
+  },
+  "latitude": 31.5301628,
+  "longtitude": 74.3213197,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdfQu5N4RjF601qjWEJQhAd7-E7qwBLd4y7JU3p8XFihwM_mK4Sn3oqV3-b4jroYzrwU_i5qpGdNjUCRjh8TQZUE_qdP64HaKTa4WVIfGqqIqdONTqnuN4dnNTDAwhQAZc-gtF3F1gQlQM=w408-h300-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x39190560f8002c69:0x1ade09a92dca688",
+  "street_view_url": "",
+  "place_id": "ChIJaSwA-GAFGTkRiKbckprgrQE",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "100523441198826545662",
+    "name": "B&M LEGAL HUB (Owner)",
+    "link": "https://www.google.com/maps/contrib/100523441198826545662"
+  },
+  "complete_address": {
+    "borough": "Ichhra",
+    "street": "170 Ferozepur Road، adjacent LESCO OFFICE",
+    "city": "Lahore",
+    "postal_code": "54000",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Huma Zulfiqar",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocK59d8NNaAbCT2jmsc5ggO6fKaOoQ-3qgFcjX4YGNbrflcbCw=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Professional team. Hard work appreciated Mian Umer great lawyer",
+      "Images": null,
+      "When": "6 days ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSSVp6SjBXa1pQYjIxaVRuQktTbHBDT0Y5TFZYYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/105008803505747010023/reviews?hl=en-US",
+      "posted_at_unix_micros": 1796046322079336,
+      "updated_at_unix_micros": 1796046322079336,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Professional team. Hard work appreciated Mian Umer great lawyer",
+      "text_translated": "",
+      "published_at": "2026-11-30T13:45:22.079336Z"
+    },
+    {
+      "Name": "Faisal",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKcHc8S2BCOpfvRv6vw3onfXK9G6Latm6Lx_5U8r1Fsbk2Y=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Handle my case with full effort and energy. Mian Umer great lawyer polite dealing.",
+      "Images": null,
+      "When": "Edited 6 days ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xrM1QzZGZkVGgxYW5saVlrMHhjekkwUjBKME4yYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/108783772857532701570/reviews?hl=en-US",
+      "posted_at_unix_micros": 1788701895337832,
+      "updated_at_unix_micros": 1796046421415260,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Handle my case with full effort and energy. Mian Umer great lawyer polite dealing.",
+      "text_translated": "",
+      "published_at": "2026-09-06T13:38:15.337832Z"
+    },
+    {
+      "Name": "Muhammad Umer",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKWfV95Nn1N8TzOIoAlPtjcM4bFoS8mOJ5v2h3jXMqebt4oGg=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I highly appreciate the bank’s professional approach and prompt response in resolving my issue. The matter was handled efficiently and with great professionalism. Thank you for your excellent customer service.",
+      "Images": null,
+      "When": "Edited 3 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pVM05tMVFZemRyVFhWU09UTnFiR0pVZG0wNVpsRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/101187696167445587156/reviews?hl=en-US",
+      "posted_at_unix_micros": 1779169773977419,
+      "updated_at_unix_micros": 1787320968096951,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I highly appreciate the bank’s professional approach and prompt response in resolving my issue. The matter was handled efficiently and with great professionalism. Thank you for your excellent customer service.",
+      "text_translated": "",
+      "published_at": "2026-05-19T05:49:33.977419Z"
+    },
+    {
+      "Name": "syedwasi shah",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLUWfTu_xXp1hC_pBwonfjBEvvkyxswh6z_KmEWz9gvrCVOPA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I had an excellent experience with this lawyer. They handled my case with professionalism, honesty, and great attention to detail. They explained every step clearly, responded promptly to my questions, and worked hard to achieve the best possible outcome. I truly appreciate their dedication and would highly recommend them to anyone looking for reliable legal services. Thank you for your outstanding support!",
+      "Images": null,
+      "When": "5 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t0V2RXaFZTR2RuWnpabU5YcGpTV3hpZG5FM1pHYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/117479189407158464152/reviews?hl=en-US",
+      "posted_at_unix_micros": 1781796569344398,
+      "updated_at_unix_micros": 1781796569344398,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I had an excellent experience with this lawyer. They handled my case with professionalism, honesty, and great attention to detail. They explained every step clearly, responded promptly to my questions, and worked hard to achieve the best possible outcome. I truly appreciate their dedication and would highly recommend them to anyone looking for reliable legal services. Thank you for your outstanding support!",
+      "text_translated": "",
+      "published_at": "2026-06-18T15:29:29.344398Z"
+    },
+    {
+      "Name": "ayesha begum",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJyCZNCJYEc775eh6iWtncBPYwTf_VubdphdHSVC3zMCLpYIQ=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "My family case was done pure professionally with in time. Great services",
+      "Images": null,
+      "When": "3 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxdVdtbzJWalpLUW5saFdsSTNUVWx0YzBkMFNuYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/101006846382859566622/reviews?hl=en-US",
+      "posted_at_unix_micros": 1787565531574983,
+      "updated_at_unix_micros": 1787565531574983,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "My family case was done pure professionally with in time. Great services",
+      "text_translated": "",
+      "published_at": "2026-08-24T09:58:51.574983Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
